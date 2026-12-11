@@ -78,7 +78,7 @@ jobs:
       HOMEBREW_NO_ANALYTICS: 1
     steps:
       - uses: actions/checkout@v7
-      - uses: Homebrew/actions/setup-homebrew@45a4e9b516547553decd9bc1056249c8f6a565a2 # main
+      - uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2 # main
       - name: Install sne from the formula
         run: |
           version="$(sed -n 's/^  version "\(.*\)"$/\1/p' Formula/sne.rb)"
