@@ -310,6 +310,17 @@ fn install_switch_and_uninstall() {
 }
 
 #[test]
+fn bare_sne_prints_help_and_succeeds() {
+    let out = Command::new(env!("CARGO_BIN_EXE_sne"))
+        .env("SNE_NO_UPDATE_CHECK", "1")
+        .output()
+        .unwrap();
+    assert!(out.status.success(), "{}", String::from_utf8_lossy(&out.stderr));
+    let stdout = String::from_utf8_lossy(&out.stdout);
+    assert!(stdout.contains("Usage:"), "{stdout}");
+}
+
+#[test]
 fn self_check_reports_a_newer_release() {
     let run = |tag: &str| {
         let body = format!(r#"{{"tag_name":"{tag}","name":"sne"}}"#).into_bytes();
