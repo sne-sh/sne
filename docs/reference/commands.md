@@ -8,6 +8,7 @@ version, you can use anything from the [version syntax](version-syntax.md).
 | Short | Same as |
 |---|---|
 | `sne -v` | `sne --version` |
+| `sne` | `sne --help` |
 | `sne -h` | `sne --help` |
 | `sne i 22` | `sne install 22` |
 | `sne u 22` | `sne use 22` |
