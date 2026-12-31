@@ -26,8 +26,10 @@ struct Cli {
     /// Print version
     #[arg(short = 'v', visible_short_alias = 'V', long = "version", action = clap::ArgAction::Version)]
     print_version: Option<bool>,
+    /// `None` when sne runs with no arguments: it prints its help and exits with 0, like `--help`.
+    /// Tools that launch a program to check it works, such as winget's validation, see an error otherwise.
     #[command(subcommand)]
-    command: Cmd,
+    command: Option<Cmd>,
 }
 
 #[derive(Subcommand)]
@@ -151,7 +153,11 @@ enum Toggle {
 }
 
 fn run() -> Result<i32> {
-    match Cli::parse().command {
+    let Some(command) = Cli::parse().command else {
+        Cli::command().print_help()?;
+        return Ok(0);
+    };
+    match command {
         Cmd::Install {
             versions,
             reinstall_packages_from,

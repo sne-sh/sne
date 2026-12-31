@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1 (unreleased)
+
+### Changes
+
+- `sne` with no arguments prints its help and exits with 0, as `sne --help` does. It used to exit
+  with 2, which tools that start a program to check it works, such as winget's validation, read as a
+  failure.
+
 ## 0.1.0 (2026-11-16)
 
 The first stable release. If you run a beta, `sne update` moves you to it. From now on a stable sne is
