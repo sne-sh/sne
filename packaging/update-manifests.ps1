@@ -144,17 +144,17 @@ $winget = "packaging/winget/manifests/s/sne-sh/sne"
 Remove-Item -Recurse -Force -ErrorAction SilentlyContinue (Join-Path $root 'packaging/winget/manifests')
 
 Write-Manifest "$winget/$Version/sne-sh.sne.yaml" @'
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.10.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.28.0.schema.json
 
 PackageIdentifier: sne-sh.sne
 PackageVersion: {{VERSION}}
 DefaultLocale: en-US
 ManifestType: version
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
 '@
 
 Write-Manifest "$winget/$Version/sne-sh.sne.installer.yaml" @'
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: sne-sh.sne
 PackageVersion: {{VERSION}}
@@ -179,14 +179,14 @@ Installers:
   InstallerUrl: {{DOWNLOADS}}/sne-{{VERSION}}-arm64-setup.exe
   InstallerSha256: {{ARM64_SUM}}
 ManifestType: installer
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
 '@ @{
     X64_SUM   = (Sum "sne-$Version-x64-setup.exe").ToUpperInvariant()
     ARM64_SUM = (Sum "sne-$Version-arm64-setup.exe").ToUpperInvariant()
 }
 
 Write-Manifest "$winget/$Version/sne-sh.sne.locale.en-US.yaml" @'
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: sne-sh.sne
 PackageVersion: {{VERSION}}
@@ -212,5 +212,5 @@ Tags:
 - cli
 ReleaseNotesUrl: {{REPO}}/releases/tag/{{VERSION}}
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0
 '@
