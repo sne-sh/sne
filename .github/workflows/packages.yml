@@ -56,6 +56,14 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7
+      # The runner's winget can be older than the manifest schema, and then it warns about the header.
+      - name: Update winget
+        shell: pwsh
+        run: |
+          Write-Host "Preinstalled: $(winget --version)"
+          Install-Module Microsoft.WinGet.Client -Force -Scope CurrentUser
+          Repair-WinGetPackageManager -Version v1.30.320 -Force
+          Write-Host "Now: $(winget --version)"
       - name: Validate
         shell: pwsh
         run: |
