@@ -1,12 +1,13 @@
 # Changelog
 
-## 0.1.1 (unreleased)
+## 0.1.1 (2026-12-31)
 
 ### Changes
 
 - `sne` with no arguments prints its help and exits with 0, as `sne --help` does. It used to exit
   with 2, which tools that start a program to check it works, such as winget's validation, read as a
   failure.
+- Updated the libraries sne is built with: anyhow, clap, clap_complete, ureq and zip.
 
 ## 0.1.0 (2026-11-16)
 

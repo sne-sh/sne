@@ -14,7 +14,7 @@
 
 [Website](https://sne-sh.github.io/sne/) | [Documentation](docs/README.md) | [Changelog](CHANGELOG.md)
 
-> Status: beta (0.1.0-beta.5). The Windows build is tested end to end. The Linux and macOS code paths are
+> Status: stable since 0.1.0. The Windows build is tested end to end. The Linux and macOS code paths are
 > covered by the test suite in CI but have had less real-world use.
 
 ## Install
