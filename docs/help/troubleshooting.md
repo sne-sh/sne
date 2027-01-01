@@ -46,6 +46,17 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 
 Then run the installer again, or add the [setup line](../getting-started/shell-setup.md) yourself.
 
+## `VCRUNTIME140.dll` was not found
+
+Versions of `sne.exe` before 0.1.2 need the Visual C++ runtime, which not every Windows PC has. Without
+it, sne does not start, so `sne update` cannot fix it. Install the latest version over it:
+
+```powershell
+irm https://raw.githubusercontent.com/sne-sh/sne/main/install.ps1 | iex
+```
+
+If you installed sne with Scoop or npm, update it there instead.
+
 ## "An Application Control policy has blocked this file"
 
 Smart App Control, or a policy of your organization, refuses to run `sne.exe` because sne is not
