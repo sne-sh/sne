@@ -64,6 +64,10 @@ jobs:
           toolchain: stable
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
       - run: cargo build --release
+      - name: sne.exe runs on a clean Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: packaging/check-windows-dlls.ps1 target/release/sne.exe
       - name: Install and switch Node versions from nodejs.org
         shell: bash
         run: |
