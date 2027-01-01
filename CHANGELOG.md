@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 (2027-01-01)
+
+### Fixes
+
+- Windows: sne starts on a PC that does not have the Visual C++ runtime. Before, it stopped with an
+  error about a missing `VCRUNTIME140.dll`. The runtime is now inside `sne.exe`.
+
 ## 0.1.1 (2026-12-31)
 
 ### Changes
