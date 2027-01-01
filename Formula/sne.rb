@@ -2,28 +2,28 @@
 class Sne < Formula
   desc "Simple Node Environment: a fast Node.js version manager"
   homepage "https://sne-sh.github.io/sne/"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/sne-sh/sne/releases/download/0.1.1/sne-0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "f7693ba008ad204bd93e38d47a1e19c76e186721b71a782f04ee3aef654e5cd9"
+      url "https://github.com/sne-sh/sne/releases/download/0.1.2/sne-0.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "12f2cdbf013f31cc217ff80a4be8eedc84e62d95cb61819335c5e672e7285ffb"
     end
     on_intel do
-      url "https://github.com/sne-sh/sne/releases/download/0.1.1/sne-0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "bb61d31f67871680a521f4f5170172244474d344f4f6f20f24c0969e5d621296"
+      url "https://github.com/sne-sh/sne/releases/download/0.1.2/sne-0.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "8ab1fff47e8fd14b308367edef2b4bb795298bf77bd81b38af63596048166f5f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sne-sh/sne/releases/download/0.1.1/sne-0.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "fe61fa27d942765a213b5125e131fde2c95e07e7ce4d5e67fbe99346f3a795a4"
+      url "https://github.com/sne-sh/sne/releases/download/0.1.2/sne-0.1.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "889a3abc70dca90ca8a4304ead50c6fec0aa95b703771e955f0d91ddd0418925"
     end
     on_intel do
-      url "https://github.com/sne-sh/sne/releases/download/0.1.1/sne-0.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b486808536bdc98aec261adddb338336fd9f2d0e2856efd6d9f6bfcc8bce0b69"
+      url "https://github.com/sne-sh/sne/releases/download/0.1.2/sne-0.1.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1096837d6ae48c9a1beb0f3e843859032f62d2b26bfc2544612a69e9bdd7d442"
     end
   end
 
