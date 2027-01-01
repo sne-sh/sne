@@ -1,18 +1,18 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Simple Node Environment: a fast, cross-platform Node.js version manager",
     "homepage": "https://sne-sh.github.io/sne/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sne-sh/sne/releases/download/0.1.0/sne-0.1.0-x86_64-pc-windows-msvc.zip",
-            "hash": "3a3aaf6bd47c1e0f72fa1bb0db41d444952e140e4b61e1f5bf5736a26938cddc",
-            "extract_dir": "sne-0.1.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/sne-sh/sne/releases/download/0.1.1/sne-0.1.1-x86_64-pc-windows-msvc.zip",
+            "hash": "c81f2b57fb6239e0ec59216aeedc399bffc96c255c94ef7ec4dcc0dcb85563ec",
+            "extract_dir": "sne-0.1.1-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/sne-sh/sne/releases/download/0.1.0/sne-0.1.0-aarch64-pc-windows-msvc.zip",
-            "hash": "8e2c91fda98a2a1109d31cc0f7c2a0fe671939c526fc5709f4ba28955ea35a10",
-            "extract_dir": "sne-0.1.0-aarch64-pc-windows-msvc"
+            "url": "https://github.com/sne-sh/sne/releases/download/0.1.1/sne-0.1.1-aarch64-pc-windows-msvc.zip",
+            "hash": "8f52e11048b2a88b5dd14842c85cb7d90840d2168ac8bf7e3afce2c155d30a4b",
+            "extract_dir": "sne-0.1.1-aarch64-pc-windows-msvc"
         }
     },
     "bin": "sne.exe",
