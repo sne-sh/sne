@@ -1,0 +1,4 @@
+# Puts the Visual C++ runtime inside sne.exe. Without this it needs VCRUNTIME140.dll, which a clean
+# Windows does not have, and does not start there.
+[target.'cfg(all(windows, target_env = "msvc"))']
+rustflags = ["-C", "target-feature=+crt-static"]

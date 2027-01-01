@@ -63,6 +63,9 @@ jobs:
         shell: bash
         run: echo "TAG=$(grep -m1 '^version' Cargo.toml | cut -d'"' -f2)" >> "$GITHUB_ENV"
       - run: cargo build --release --target ${{ matrix.target }}
+      - name: sne.exe runs on a clean Windows
+        shell: pwsh
+        run: packaging/check-windows-dlls.ps1 "target/${{ matrix.target }}/release/sne.exe"
       - name: Portable zip
         shell: pwsh
         run: |
